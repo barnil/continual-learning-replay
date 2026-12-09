@@ -15,3 +15,4 @@ __pycache__/
 results_test/
 results_demo/
 results_tiny_old/
+.DS_Store
