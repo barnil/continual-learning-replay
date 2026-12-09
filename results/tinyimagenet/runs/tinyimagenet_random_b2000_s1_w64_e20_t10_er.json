@@ -1,0 +1,115 @@
+{
+ "run": "tinyimagenet_random_b2000_s1_w64_e20_t10_er",
+ "dataset": "tinyimagenet",
+ "data": "/tmp/data",
+ "out": "/kaggle/working/results_tiny",
+ "strategies": [
+  "random",
+  "kcenter",
+  "herding",
+  "balanced",
+  "none",
+  "joint"
+ ],
+ "budgets": [
+  2000,
+  5000
+ ],
+ "seeds": [
+  0,
+  1
+ ],
+ "tasks": 10,
+ "max_tasks": null,
+ "epochs": 20,
+ "batch_size": 128,
+ "lr": 0.05,
+ "mem_batch": null,
+ "width": 64,
+ "strategy": "random",
+ "budget": 2000,
+ "seed": 1,
+ "acc_matrix": [
+  [
+   66.6
+  ],
+  [
+   40.1,
+   69.9
+  ],
+  [
+   28.2,
+   33.2,
+   77.4
+  ],
+  [
+   21.3,
+   23.8,
+   35.7,
+   74.3
+  ],
+  [
+   21.0,
+   17.1,
+   27.2,
+   25.9,
+   72.0
+  ],
+  [
+   14.8,
+   16.3,
+   19.4,
+   17.3,
+   21.1,
+   72.0
+  ],
+  [
+   11.0,
+   11.3,
+   13.0,
+   13.1,
+   14.5,
+   18.4,
+   72.7
+  ],
+  [
+   8.2,
+   8.0,
+   13.0,
+   8.8,
+   13.4,
+   12.8,
+   21.5,
+   81.2
+  ],
+  [
+   5.6,
+   6.2,
+   10.8,
+   8.6,
+   7.9,
+   8.5,
+   10.0,
+   16.5,
+   77.6
+  ],
+  [
+   8.4,
+   7.1,
+   10.9,
+   7.0,
+   6.5,
+   7.1,
+   9.0,
+   12.1,
+   16.6,
+   84.4
+  ]
+ ],
+ "final_avg_acc": 16.91,
+ "avg_forgetting": 64.33,
+ "last_task_acc": 84.4,
+ "selection_time_s": 0.2,
+ "train_time_s": 1019.9,
+ "n_tasks": 10
+}

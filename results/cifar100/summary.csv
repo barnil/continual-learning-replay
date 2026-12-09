@@ -1,0 +1,17 @@
+run,dataset,strategy,budget,seed,width,epochs,n_tasks,final_avg_acc,avg_forgetting,last_task_acc,selection_time_s,train_time_s
+cifar100_random_b500_s0_w64_e20_t10_er,cifar100,random,500,0,64,20,10,17.38,71.71,86.1,0.15,539.0
+cifar100_random_b1000_s0_w64_e20_t10_er,cifar100,random,1000,0,64,20,10,24.5,63.29,84.9,0.13,542.1
+cifar100_random_b2000_s0_w64_e20_t10_er,cifar100,random,2000,0,64,20,10,35.83,51.11,86.4,0.17,543.0
+cifar100_kcenter_b500_s0_w64_e20_t10_er,cifar100,kcenter,500,0,64,20,10,11.81,77.48,85.1,4.94,547.5
+cifar100_kcenter_b1000_s0_w64_e20_t10_er,cifar100,kcenter,1000,0,64,20,10,15.5,74.13,86.1,5.18,547.7
+cifar100_kcenter_b2000_s0_w64_e20_t10_er,cifar100,kcenter,2000,0,64,20,10,24.9,63.97,87.3,5.79,547.1
+cifar100_herding_b500_s0_w64_e20_t10_er,cifar100,herding,500,0,64,20,10,19.95,68.24,86.2,4.75,546.7
+cifar100_herding_b1000_s0_w64_e20_t10_er,cifar100,herding,1000,0,64,20,10,28.8,59.33,88.2,5.02,547.3
+cifar100_herding_b2000_s0_w64_e20_t10_er,cifar100,herding,2000,0,64,20,10,39.0,46.84,86.1,5.62,547.4
+cifar100_balanced_b500_s0_w64_e20_t10_er,cifar100,balanced,500,0,64,20,10,17.46,71.62,86.4,0.03,541.8
+cifar100_balanced_b1000_s0_w64_e20_t10_er,cifar100,balanced,1000,0,64,20,10,25.24,62.89,86.1,0.03,540.3
+cifar100_balanced_b2000_s0_w64_e20_t10_er,cifar100,balanced,2000,0,64,20,10,35.88,51.11,86.1,0.02,541.2
+cifar100_none_b0_s0_w64_e20_t10_er,cifar100,none,0,0,64,20,10,8.19,77.52,81.9,0.0,316.8
+cifar100_joint_b0_s0_w64_e20_t10_er,cifar100,joint,0,0,64,20,10,724.2,0.0,68.2,0.0,311.8
+cifar100_facility_b500_s0_w64_e20_t10_er,cifar100,facility,500,0,64,20,10,21.11,67.54,84.5,4.79,539.7
+cifar100_facility_b1000_s0_w64_e20_t10_er,cifar100,facility,1000,0,64,20,10,29.57,58.24,86.5,4.96,546.9

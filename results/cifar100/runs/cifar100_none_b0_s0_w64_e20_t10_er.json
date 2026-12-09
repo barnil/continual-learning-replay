@@ -1,0 +1,115 @@
+{
+ "run": "cifar100_none_b0_s0_w64_e20_t10_er",
+ "dataset": "cifar100",
+ "data": "/content/drive/MyDrive/cl_data",
+ "out": "results_cifar",
+ "strategies": [
+  "random",
+  "kcenter",
+  "herding",
+  "balanced",
+  "none",
+  "joint"
+ ],
+ "budgets": [
+  500,
+  1000,
+  2000
+ ],
+ "seeds": [
+  0
+ ],
+ "tasks": 10,
+ "max_tasks": null,
+ "epochs": 20,
+ "batch_size": 128,
+ "lr": 0.05,
+ "mem_batch": null,
+ "width": 64,
+ "strategy": "none",
+ "budget": 0,
+ "seed": 0,
+ "acc_matrix": [
+  [
+   72.8
+  ],
+  [
+   0.0,
+   77.3
+  ],
+  [
+   0.0,
+   0.0,
+   74.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   73.6
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   82.1
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   78.2
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   76.9
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   77.1
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   85.7
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   81.9
+  ]
+ ],
+ "final_avg_acc": 8.19,
+ "avg_forgetting": 77.52,
+ "last_task_acc": 81.9,
+ "selection_time_s": 0.0,
+ "train_time_s": 316.8,
+ "n_tasks": 10
+}

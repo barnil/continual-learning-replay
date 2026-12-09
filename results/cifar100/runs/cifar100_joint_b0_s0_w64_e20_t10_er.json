@@ -1,0 +1,52 @@
+{
+ "run": "cifar100_joint_b0_s0_w64_e20_t10_er",
+ "dataset": "cifar100",
+ "data": "/content/drive/MyDrive/cl_data",
+ "out": "results_cifar",
+ "strategies": [
+  "random",
+  "kcenter",
+  "herding",
+  "balanced",
+  "none",
+  "joint"
+ ],
+ "budgets": [
+  500,
+  1000,
+  2000
+ ],
+ "seeds": [
+  0
+ ],
+ "tasks": 10,
+ "max_tasks": null,
+ "epochs": 20,
+ "batch_size": 128,
+ "lr": 0.05,
+ "mem_batch": null,
+ "width": 64,
+ "strategy": "joint",
+ "budget": 0,
+ "seed": 0,
+ "acc_matrix": [
+  [
+   73.9,
+   73.4,
+   75.3,
+   70.2,
+   70.8,
+   71.9,
+   72.3,
+   71.3,
+   76.9,
+   68.2
+  ]
+ ],
+ "final_avg_acc": 724.2,
+ "avg_forgetting": 0.0,
+ "last_task_acc": 68.2,
+ "selection_time_s": 0.0,
+ "train_time_s": 311.8,
+ "n_tasks": 10
+}

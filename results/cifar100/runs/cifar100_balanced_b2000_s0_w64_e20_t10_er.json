@@ -1,0 +1,115 @@
+{
+ "run": "cifar100_balanced_b2000_s0_w64_e20_t10_er",
+ "dataset": "cifar100",
+ "data": "/content/drive/MyDrive/cl_data",
+ "out": "results_cifar",
+ "strategies": [
+  "random",
+  "kcenter",
+  "herding",
+  "balanced",
+  "none",
+  "joint"
+ ],
+ "budgets": [
+  500,
+  1000,
+  2000
+ ],
+ "seeds": [
+  0
+ ],
+ "tasks": 10,
+ "max_tasks": null,
+ "epochs": 20,
+ "batch_size": 128,
+ "lr": 0.05,
+ "mem_batch": null,
+ "width": 64,
+ "strategy": "balanced",
+ "budget": 2000,
+ "seed": 0,
+ "acc_matrix": [
+  [
+   72.8
+  ],
+  [
+   67.1,
+   75.0
+  ],
+  [
+   57.8,
+   58.9,
+   78.6
+  ],
+  [
+   48.8,
+   53.0,
+   55.3,
+   76.8
+  ],
+  [
+   48.4,
+   45.9,
+   46.1,
+   44.7,
+   87.0
+  ],
+  [
+   40.2,
+   44.0,
+   41.0,
+   35.7,
+   50.2,
+   84.4
+  ],
+  [
+   37.5,
+   40.9,
+   35.4,
+   30.9,
+   39.5,
+   42.6,
+   85.5
+  ],
+  [
+   37.4,
+   34.8,
+   35.7,
+   33.3,
+   24.3,
+   36.9,
+   39.9,
+   81.9
+  ],
+  [
+   33.6,
+   32.0,
+   27.6,
+   30.5,
+   32.9,
+   34.3,
+   31.6,
+   46.3,
+   90.7
+  ],
+  [
+   31.5,
+   29.8,
+   27.7,
+   25.1,
+   30.0,
+   29.4,
+   26.3,
+   33.0,
+   39.9,
+   86.1
+  ]
+ ],
+ "final_avg_acc": 35.88,
+ "avg_forgetting": 51.11,
+ "last_task_acc": 86.1,
+ "selection_time_s": 0.02,
+ "train_time_s": 541.2,
+ "n_tasks": 10
+}

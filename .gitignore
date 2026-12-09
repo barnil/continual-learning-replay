@@ -1,0 +1,17 @@
+# datasets (downloaded automatically by dataset.py)
+data/
+cl_data/
+*.npz
+*.zip
+tiny-imagenet-200/
+cifar-100-python/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# scratch runs
+results_test/
+results_demo/
+results_tiny_old/

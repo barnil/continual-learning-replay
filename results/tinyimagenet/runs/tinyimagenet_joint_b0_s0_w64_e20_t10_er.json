@@ -1,0 +1,52 @@
+{
+ "run": "tinyimagenet_joint_b0_s0_w64_e20_t10_er",
+ "dataset": "tinyimagenet",
+ "data": "/tmp/data",
+ "out": "/kaggle/working/results_tiny",
+ "strategies": [
+  "random",
+  "kcenter",
+  "herding",
+  "balanced",
+  "none",
+  "joint"
+ ],
+ "budgets": [
+  2000,
+  5000
+ ],
+ "seeds": [
+  0,
+  1
+ ],
+ "tasks": 10,
+ "max_tasks": null,
+ "epochs": 20,
+ "batch_size": 128,
+ "lr": 0.05,
+ "mem_batch": null,
+ "width": 64,
+ "strategy": "joint",
+ "budget": 0,
+ "seed": 0,
+ "acc_matrix": [
+  [
+   62.3,
+   62.3,
+   58.7,
+   61.6,
+   57.3,
+   52.4,
+   58.3,
+   60.2,
+   64.2,
+   54.6
+  ]
+ ],
+ "final_avg_acc": 591.9,
+ "avg_forgetting": 0.0,
+ "last_task_acc": 54.6,
+ "selection_time_s": 0.0,
+ "train_time_s": 598.0,
+ "n_tasks": 10
+}
