@@ -4,7 +4,7 @@ Deep Learning Lab (CSA241512) micro-project · Barnil Mahanta, Arpan Goswami, An
 
 Neural networks forget old classes when they learn new ones. Experience replay keeps a small memory of old images and trains on it alongside new data. This project asks **which images that memory should keep**. We compare five selection methods under identical memory budgets on CIFAR-100 and Tiny ImageNet.
 
-**Main finding:** pure diversity (k-center) is the worst replay method, 6–11 points below random, because it stores outliers. Typical images (herding) beat random under every memory size and class order. Facility location, which is diverse *and* typical, gives the best CIFAR-100 results.
+**Main finding:** pure diversity (k-center) is the worst replay method, 6–11 points below random, because it stores outliers. Typical images (herding) beat random under every memory size and class order. Facility location, which is diverse *and* typical, is the best method in all five settings: 3.0–5.1 points above random and 0.4–2.2 above herding, at a selection cost of a few seconds per run.
 
 ## Results
 
@@ -16,8 +16,8 @@ Final average accuracy (%) after 10 tasks, class-incremental. Tiny ImageNet: mea
 | K-center (pure diversity) | 11.8 | 15.5 | 24.9 | 9.9 ± 0.9 | 16.0 ± 1.2 |
 | Random (reservoir) | 17.4 | 24.5 | 35.8 | 16.3 ± 0.9 | 26.3 ± 0.5 |
 | Class-balanced | 17.5 | 25.2 | 35.9 | 16.5 ± 1.3 | 26.6 ± 0.8 |
-| Herding (iCaRL) | 20.0 | 28.8 | **39.0** | **18.0 ± 1.3** | **29.0 ± 0.8** |
-| Facility location (proposed) | **21.1** | **29.6** | pending | pending | pending |
+| Herding (iCaRL) | 20.0 | 28.8 | 39.0 | 18.0 ± 1.3 | 29.0 ± 0.8 |
+| Facility location (proposed) | **21.1** | **29.6** | **39.4** | **20.2 ± 1.3** | **29.3 ± 0.7** |
 | Joint training (upper bound) | 72.4 | 72.4 | 72.4 | 59.3 ± 0.1 | 59.3 ± 0.1 |
 
 For reference, the DER paper (Buzzega et al., 2020) reports 27.4% for experience replay with 5,120 images and 60.0% for joint training on Sequential Tiny ImageNet.
