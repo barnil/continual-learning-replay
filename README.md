@@ -22,6 +22,8 @@ Final average accuracy (%) after 10 tasks, class-incremental. Tiny ImageNet: mea
 
 For reference, the DER paper (Buzzega et al., 2020) reports 27.4% for experience replay with 5,120 images and 60.0% for joint training on Sequential Tiny ImageNet.
 
+![Images kept by each method](figures/memory_examples.png)
+
 ## Methods compared
 
 | Method | What it keeps per class | Source |
